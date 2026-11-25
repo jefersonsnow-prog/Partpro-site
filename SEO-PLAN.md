@@ -29,7 +29,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Éviter les tics d'IA : pas de « sans mauvaise surprise » à répétition, pas de « en toute sérénité », pas de mots en trop en fin de phrase.
 - Ne pas cannibaliser : vérifier dans le Journal qu'aucun article publié ne cible déjà le même mot-clé. Si c'est le cas, mettre à jour l'article existant (champ `updated`) plutôt que d'en créer un nouveau.
 
-## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026 et le 23/11/2026 — revérifier avant usage)
+## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026 et le 25/11/2026 — revérifier avant usage)
 
 - Prime à l'autoconsommation : **supprimée** (arrêté du 1er juin 2026) pour les demandes de raccordement déposées depuis le 5 juin 2026.
 - Rachat du surplus solaire (nouvelles demandes) : 1,1 c€ HT/kWh, indexé 2 %/an, contrat 20 ans. ≤ 9 kWc : vente totale impossible.
@@ -41,7 +41,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - PAC air-air : pas de MaPrimeRénov' par geste ; TVA 5,5 % depuis le 18/07/2026 (arrêté du 13/07/2026, JO 17/07) : appareil fixe posé par un pro, logement > 2 ans, ≤ 12 kW classe ≥ A++ (mono-split) / ≥ A+ (multi-split) ; sinon pose 10 %, matériel seul 20 % (précisé le 21/11/2026). Prime CEE possible (fiche BAR-TH-129, pro RGE), montant libre.
 - Offre intégrée PAC (arrêté du 6/11/2026, JO du 10/11) : depuis le 17/11/2026, bonification CEE 760 000 / 875 000 kWh cumac (chauffage seul / + ECS) pour PAC air-eau agréée remplaçant une chaudière gaz/fioul/charbon, ménages en précarité énergétique, résidence principale. Exclue si aide Anah demandée (sauf refus) ; pas de cumul Coup de pouce Chauffage. « Aide moyenne 9 800 € » = annonce gouvernement, aucun montant en € dans le texte.
 - CEE : depuis le 16/11/2026 (arrêté du 5/11), « modestes » renommés « précarité énergétique » (plafonds hors IDF : 22 259 € pour 1 pers., 32 553 € pour 2, 45 735 € pour 4) ; anciens « précaires » deviennent « très modestes ».
-- Coup de pouce Chauffage : bonification réservée aux PAC agréées (décret 2026-413) pour les devis signés depuis le 1er/09/2026. Montant fixé par chaque signataire.
+- Coup de pouce Chauffage : bonification réservée aux PAC agréées (décret 2026-413) pour les devis signés depuis le 1er/09/2026 (n° d'agrément sur devis et facture). Montant fixé par chaque signataire (plus de montant fixe depuis le 1/10/2025). Équipements : PAC air-eau, PAC eau-eau, chaudière biomasse, SSC, raccordement réseau de chaleur, en remplacement charbon/fioul/gaz ; prévu jusqu'au 31/12/2030 (service-public F34421, vérifié 25/11/2026). Cumulable MaPrimeRénov' par geste et éco-PTZ.
 - MaPrimeRénov' PAC en 2027 : suppression annoncée (15/10/2026) au 1er/01/2027 via le budget 2027. Au 23/11/2026 : 1re partie du PLF rejetée par l'Assemblée le 4/11 (mission Cohésion des territoires non débattue), texte au Sénat (mission Cohésion le 1er/12, vote global le 9/12), aucun décret publié → forfait 2026 toujours applicable ; aucune règle de transition connue → conseiller de déposer en décembre 2026. Revérifier à chaque article PAC.
 - MaPrimeAdapt' : 70 ans et +, ou 60-69 ans GIR 1 à 6, ou handicap (≥ 50 % ou PCH) ; revenus modestes/très modestes ; 50 % / 70 % des travaux HT, plafond 22 000 € HT ; AMO obligatoire ; dossier avant travaux.
 
@@ -57,7 +57,7 @@ Priorité aux requêtes avec intention de projet (prix, aides, comparatifs, « q
 - [x] Prix des panneaux solaires en 2026 selon la puissance (3, 6, 9 kWc)
 - [x] Prix d'une climatisation réversible (mono-split, multi-split) en 2026
 - [x] Remplacer une chaudière gaz par une pompe à chaleur : étapes, coût, aides
-- [ ] Prime CEE / Coup de pouce Chauffage 2026 : montants et conditions
+- [x] Prime CEE / Coup de pouce Chauffage 2026 : montants et conditions
 - [ ] Panneaux solaires à Lyon : ensoleillement, production, démarches en mairie
 - [ ] Combien produit un panneau solaire en Auvergne-Rhône-Alpes ?
 - [ ] Pompe à chaleur à Saint-Étienne et dans la Loire : climat, choix, aides
@@ -102,3 +102,4 @@ Ces sujets peuvent être réécrits proprement (meilleure qualité, chiffres à 
 | 2026-11-20 | prix-panneaux-solaires-2026 | prix panneaux solaires 2026 | Solaire |
 | 2026-11-21 | prix-climatisation-reversible-2026 | prix climatisation réversible | Climatisation |
 | 2026-11-23 | remplacer-chaudiere-gaz-pompe-a-chaleur | remplacer chaudière gaz par pompe à chaleur | Pompe à chaleur |
+| 2026-11-25 | prime-cee-coup-de-pouce-chauffage-2026 | prime CEE coup de pouce chauffage | Aides et financement |
