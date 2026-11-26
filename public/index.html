@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Figtree:wght@400;500;600&family=Montserrat:wght@300;400&display=swap">
 <style>
 /* Layout : noir profond, titres très larges en blanc, un seul accent or "soleil". Inspiré Ultra. */
 :root{
@@ -395,6 +395,25 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
 /* Apparition douce au défilement (le contenu reste visible sans JS) */
 .reveal{transition:opacity .8s ease,transform .8s ease}
 .js .reveal.pending{opacity:0;transform:translateY(28px)}
+
+/* Logo Zerotrace (partenaire vitres) */
+.zt-logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1;text-transform:none;letter-spacing:normal;font-weight:400;background:#fff;color:#000;border-radius:16px;padding:16px 22px 14px;text-decoration:none}
+.zt-logo .mot{font:300 1.7rem/1 "Montserrat",system-ui,sans-serif;letter-spacing:.01em}
+.zt-logo .t{position:relative;display:inline-block}
+.zt-logo .t svg{position:absolute;left:50%;top:-.42em;width:.5em;height:.5em;transform:translateX(-30%)}
+.zt-logo .sous{font:400 .6rem/1 "Montserrat",system-ui,sans-serif;letter-spacing:.06em;margin-top:.45em;color:#5A6670}
+/* Nettoyage : pro et particulier */
+.net2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:900px){.net2{grid-template-columns:minmax(0,1fr)}}
+.net-card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,3.5vw,40px);display:flex;flex-direction:column;gap:18px;min-width:0}
+.net-card.part{border-color:rgba(242,179,61,.55);background:radial-gradient(600px 260px at 100% 0%,rgba(242,179,61,.12),transparent 70%),var(--card)}
+.net-card h3{font-family:var(--display);font-stretch:110%;font-weight:800;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.1;margin:0}
+.net-card .tag{align-self:flex-start;font:700 .75rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--sun);border:1px solid rgba(242,179,61,.5);border-radius:999px;padding:7px 12px}
+.net-price{display:flex;align-items:baseline;gap:8px 14px;flex-wrap:wrap}
+.net-price b{font-family:var(--display);font-stretch:118%;font-weight:900;font-size:clamp(3.2rem,7vw,4.8rem);line-height:.9;color:var(--sun)}
+.net-price span{color:var(--mute);font-size:1.05rem}
+.net-card .with{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--mute);font-size:.95rem}
+.net-card .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
 </style>
 </head>
 <body>
@@ -448,12 +467,69 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
           <a class="btn btn-line" href="tel:+33698977180">Appeler le 06 98 97 71 80</a>
         </div>
         <div class="trust"><span>100 % gratuit pour vous</span><span>Professionnels vérifiés</span><span>Réponse sous 24 h</span><span>Auvergne-Rhône-Alpes · Île-de-France · Nord</span></div>
-        <p class="also">Aussi : <a href="#vendre">vendre un bien</a> · <a href="#nettoyage">nettoyage professionnel</a></p>
+        <p class="also">Aussi : <a href="#vendre">vendre un bien</a> · <a href="#nettoyage">nettoyage pro et particulier</a></p>
       </div>
       <div id="zpanel" class="zpanel" hidden aria-live="polite"></div>
     </div>
   </div>
 </section>
+
+<!-- PARCOURS 60 SECONDES -->
+<section id="projet" class="band"><div class="wrap form-wrap">
+  <div>
+    <p class="eyebrow">Votre projet</p>
+    <h2 style="margin-top:14px">60 secondes pour être bien accompagné.</h2>
+    <p class="lead" style="margin-top:18px">Répondez à quelques questions, on vous rappelle sous 24 h.</p>
+    <div class="side-points">
+      <div><strong>0 €</strong><span>pour vous, sans engagement</span></div>
+      <div><strong>24 h</strong><span>pour vous rappeler</span></div>
+      <div><strong>1</strong><span>seul interlocuteur</span></div>
+    </div>
+  </div>
+
+  <div class="quiz" aria-live="polite">
+    <div class="progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    <p class="steplabel" id="steplabel">Étape 1 sur 3 · Votre projet</p>
+
+    <div id="s1">
+      <p class="q-title">Quel est votre projet ?</p>
+      <div class="choices">
+        <button type="button" class="choice" data-u="renovation"><span class="ic">☀</span><span><b>Travaux de la maison</b><small>Énergie, toiture, fenêtres, isolation, salle de bain, rénovation…</small></span></button>
+        <button type="button" class="choice" data-u="vente"><span class="ic">⌂</span><span><b>Vendre un bien</b><small>Maison, appartement, immeuble, terrain</small></span></button>
+        <button type="button" class="choice" data-u="nettoyage"><span class="ic">✦</span><span><b>Nettoyage</b><small>Locaux pro, ou vitres de votre logement (89 €)</small></span></button>
+        <button type="button" class="choice" data-u="pro"><span class="ic">◆</span><span><b>Je suis un professionnel</b><small>Devenir partenaire PartPro</small></span></button>
+      </div>
+    </div>
+
+    <div id="s2" hidden>
+      <p class="q-title" id="s2-title">Précisez votre besoin</p>
+      <div class="fields" id="s2-fields"></div>
+      <p class="err" id="err2"></p>
+      <div class="q-nav"><button type="button" class="back" data-back="1">← Retour</button><button type="button" class="btn btn-sun" id="next2">Continuer →</button></div>
+    </div>
+
+    <form id="s3" hidden novalidate>
+      <p class="q-title">Où peut-on vous rappeler ?</p>
+      <div class="fields">
+        <label class="f">Prénom<input id="prenom" name="Prénom" autocomplete="given-name" required></label>
+        <label class="f">Nom<input id="nom" name="Nom" autocomplete="family-name" required></label>
+        <label class="f">Téléphone<input id="tel" name="Téléphone" type="tel" autocomplete="tel" required></label>
+        <label class="f">Email (facultatif)<input id="email" name="Email" type="email" autocomplete="email"></label>
+        <label class="f full">Code postal<input id="cp" name="Code postal" inputmode="numeric" maxlength="5" required></label>
+        <label class="consent full"><input type="checkbox" id="rgpd" required><span>J'accepte que PartPro utilise ces informations pour me recontacter au sujet de ma demande. Elles ne sont transmises qu'au professionnel retenu, avec mon accord. <a href="confidentialite.html" style="color:var(--sun)">En savoir plus</a></span></label>
+      </div>
+      <p class="f-reassure">Gratuit pour vous : ce sont les professionnels qui rémunèrent PartPro, uniquement quand les travaux sont faits.</p>
+      <p class="err" id="err3"></p>
+      <div class="q-nav"><button type="button" class="back" data-back="2">← Retour</button><button type="submit" class="btn btn-sun">Envoyer ma demande</button></div>
+    </form>
+
+    <div id="s4" class="done" hidden>
+      <div class="big">✓</div>
+      <p class="q-title" style="margin:0">Merci, c'est bien reçu !</p>
+      <p style="color:var(--mute)">Nous vous rappelons sous 24 h. En attendant, vous pouvez nous joindre au 06 98 97 71 80.</p>
+    </div>
+  </div>
+</div></section>
 
 <!-- UNIVERS -->
 <section><div class="wrap">
@@ -472,7 +548,7 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
     </a>
     <a class="u-card reveal" href="#nettoyage">
       <img src="https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=1000&q=80" alt="Nettoyage d'un bureau">
-      <div class="u-body"><p class="eyebrow">Entreprises</p><h3>Nettoyage professionnel</h3><p>Bureaux, commerces, copropriétés, fin de chantier : une équipe fiable, au bon rythme.</p><span class="u-go">Découvrir →</span></div>
+      <div class="u-body"><p class="eyebrow">Pros et particuliers</p><h3>Nettoyage</h3><p>Bureaux, commerces, copropriétés… et les vitres de votre logement à 89 € TTC le passage.</p><span class="u-go">Découvrir →</span></div>
     </a>
   </div>
 </div></section>
@@ -605,19 +681,38 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
 </div></section>
 
 <!-- NETTOYAGE -->
-<section id="nettoyage" class="band"><div class="wrap split">
-  <div class="reveal">
-    <p class="eyebrow">Nettoyage professionnel</p>
-    <h2 style="margin-top:14px">Des locaux propres chaque matin, sans y penser.</h2>
-    <p class="lead" style="margin-top:20px">On vous met en relation avec une entreprise de nettoyage fiable, à la fréquence qui vous convient.</p>
-    <ul class="list">
-      <li><div><b>Bureaux et commerces</b><span>Entretien quotidien ou hebdomadaire, tôt le matin ou après la fermeture.</span></div></li>
-      <li><div><b>Copropriétés</b><span>Parties communes, halls, escaliers, local poubelles.</span></div></li>
-      <li><div><b>Fin de chantier</b><span>Remise au propre après travaux, avant une vente ou une location.</span></div></li>
-    </ul>
-    <p class="note"><b>Particuliers</b> · Vos vitres nettoyées avec Zerotrace, notre partenaire : 89 € TTC le passage, sans engagement. <a href="/nettoyage-vitres-lyon/" style="color:var(--ink);font-weight:600;white-space:nowrap">Voir l'offre →</a></p>
+<section id="nettoyage" class="band"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Nettoyage</p>
+    <h2>Pour vos locaux comme pour votre maison.</h2>
   </div>
-  <div class="ph reveal"><img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=1100&q=80" alt="Bureaux en open space propres" loading="lazy"></div>
+  <div class="net2">
+    <article class="net-card reveal">
+      <span class="tag">Professionnels</span>
+      <h3>Des locaux propres chaque matin, sans y penser.</h3>
+      <p class="lead" style="margin:0">On vous met en relation avec une entreprise de nettoyage fiable, à la fréquence qui vous convient.</p>
+      <ul class="list">
+        <li><div><b>Bureaux et commerces</b><span>Entretien quotidien ou hebdomadaire, tôt le matin ou après la fermeture.</span></div></li>
+        <li><div><b>Copropriétés</b><span>Parties communes, halls, escaliers, local poubelles.</span></div></li>
+        <li><div><b>Fin de chantier</b><span>Remise au propre après travaux, avant une vente ou une location.</span></div></li>
+      </ul>
+      <div class="acts"><a class="btn btn-line" href="#projet" data-pick="nettoyage">Demander un devis →</a></div>
+    </article>
+    <article class="net-card part reveal">
+      <span class="tag">Particuliers</span>
+      <h3>Vos vitres nettes toute l'année.</h3>
+      <div class="net-price"><b>89 €</b><span>TTC le passage, sans engagement</span></div>
+      <ul class="list">
+        <li><div><b>Prix fixe</b><span>Maison ou appartement standard, quel que soit le nombre de fenêtres.</span></div></li>
+        <li><div><b>Au rythme qui vous va</b><span>Tous les mois, tous les 2 mois ou tous les 3 mois. Vous arrêtez quand vous voulez.</span></div></li>
+        <li><div><b>Sur devis si besoin</b><span>Grandes baies vitrées, plusieurs étages ou logement atypique.</span></div></li>
+      </ul>
+      <div class="with">Avec notre partenaire
+        <a class="zt-logo" href="/nettoyage-vitres-lyon/" aria-label="Zerotrace, window cleaning service : voir l'offre"><span class="mot" aria-hidden="true">zero<span class="t">t<svg viewBox="0 0 32 32"><path d="M16 1c.9 8.4 4.6 12.1 15 15-10.4 2.9-14.1 6.6-15 15-.9-8.4-4.6-12.1-15-15C11.4 13.1 15.1 9.4 16 1z" fill="#6EC1EA"/></svg></span>race</span><span class="sous" aria-hidden="true">window cleaning service</span></a>
+      </div>
+      <div class="acts"><a class="btn btn-sun" href="/nettoyage-vitres-lyon/">Voir l'offre vitres →</a></div>
+    </article>
+  </div>
 </div></section>
 
 <!-- QUI JE SUIS -->
@@ -749,62 +844,7 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
   </div>
 </div></section>
 
-<!-- PARCOURS 60 SECONDES -->
-<section id="projet" class="band"><div class="wrap form-wrap">
-  <div>
-    <p class="eyebrow">Votre projet</p>
-    <h2 style="margin-top:14px">60 secondes pour être bien accompagné.</h2>
-    <p class="lead" style="margin-top:18px">Répondez à quelques questions, on vous rappelle sous 24 h.</p>
-    <div class="side-points">
-      <div><strong>0 €</strong><span>pour vous, sans engagement</span></div>
-      <div><strong>24 h</strong><span>pour vous rappeler</span></div>
-      <div><strong>1</strong><span>seul interlocuteur</span></div>
-    </div>
-  </div>
 
-  <div class="quiz" aria-live="polite">
-    <div class="progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-    <p class="steplabel" id="steplabel">Étape 1 sur 3 · Votre projet</p>
-
-    <div id="s1">
-      <p class="q-title">Quel est votre projet ?</p>
-      <div class="choices">
-        <button type="button" class="choice" data-u="renovation"><span class="ic">☀</span><span><b>Travaux de la maison</b><small>Énergie, toiture, fenêtres, isolation, salle de bain, rénovation…</small></span></button>
-        <button type="button" class="choice" data-u="vente"><span class="ic">⌂</span><span><b>Vendre un bien</b><small>Maison, appartement, immeuble, terrain</small></span></button>
-        <button type="button" class="choice" data-u="nettoyage"><span class="ic">✦</span><span><b>Nettoyage professionnel</b><small>Bureaux, commerce, copropriété, chantier</small></span></button>
-        <button type="button" class="choice" data-u="pro"><span class="ic">◆</span><span><b>Je suis un professionnel</b><small>Devenir partenaire PartPro</small></span></button>
-      </div>
-    </div>
-
-    <div id="s2" hidden>
-      <p class="q-title" id="s2-title">Précisez votre besoin</p>
-      <div class="fields" id="s2-fields"></div>
-      <p class="err" id="err2"></p>
-      <div class="q-nav"><button type="button" class="back" data-back="1">← Retour</button><button type="button" class="btn btn-sun" id="next2">Continuer →</button></div>
-    </div>
-
-    <form id="s3" hidden novalidate>
-      <p class="q-title">Où peut-on vous rappeler ?</p>
-      <div class="fields">
-        <label class="f">Prénom<input id="prenom" name="Prénom" autocomplete="given-name" required></label>
-        <label class="f">Nom<input id="nom" name="Nom" autocomplete="family-name" required></label>
-        <label class="f">Téléphone<input id="tel" name="Téléphone" type="tel" autocomplete="tel" required></label>
-        <label class="f">Email (facultatif)<input id="email" name="Email" type="email" autocomplete="email"></label>
-        <label class="f full">Code postal<input id="cp" name="Code postal" inputmode="numeric" maxlength="5" required></label>
-        <label class="consent full"><input type="checkbox" id="rgpd" required><span>J'accepte que PartPro utilise ces informations pour me recontacter au sujet de ma demande. Elles ne sont transmises qu'au professionnel retenu, avec mon accord. <a href="confidentialite.html" style="color:var(--sun)">En savoir plus</a></span></label>
-      </div>
-      <p class="f-reassure">Gratuit pour vous : ce sont les professionnels qui rémunèrent PartPro, uniquement quand les travaux sont faits.</p>
-      <p class="err" id="err3"></p>
-      <div class="q-nav"><button type="button" class="back" data-back="2">← Retour</button><button type="submit" class="btn btn-sun">Envoyer ma demande</button></div>
-    </form>
-
-    <div id="s4" class="done" hidden>
-      <div class="big">✓</div>
-      <p class="q-title" style="margin:0">Merci, c'est bien reçu !</p>
-      <p style="color:var(--mute)">Nous vous rappelons sous 24 h. En attendant, vous pouvez nous joindre au 06 98 97 71 80.</p>
-    </div>
-  </div>
-</div></section>
 
 </main>
 
@@ -866,18 +906,20 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
       {id:"v_delai",label:"Vous souhaitez vendre",type:"select",options:["Le plus vite possible","Dans les 3 mois","Dans les 6 mois","Je me renseigne"]},
       {id:"v_etat",label:"État du bien",type:"select",options:["Travaux importants","Quelques travaux","Bon état"]},
       {id:"v_desc",label:"Ce qu'on doit savoir (facultatif)",type:"textarea",full:true,optional:true}]},
-    nettoyage:{title:"Vos locaux à entretenir",fields:[
-      {id:"n_type",label:"Type de locaux",type:"select",options:["Bureaux","Commerce","Copropriété","Fin de chantier","Autre"]},
-      {id:"n_freq",label:"Fréquence",type:"select",options:["Tous les jours","Plusieurs fois par semaine","Une fois par semaine","Ponctuel"]},
-      {id:"n_surface",label:"Surface approximative (m²)",type:"text",optional:true},
-      {id:"n_entreprise",label:"Nom de votre entreprise",type:"text",optional:true}]},
+    nettoyage:{title:"Ce qu'il faut nettoyer",fields:[
+      {id:"n_type",label:"Type de nettoyage",type:"select",groups:[
+        {label:"Particuliers",options:["Vitres de mon logement (forfait 89 € TTC)","Vitres : baies vitrées ou logement atypique (devis)"]},
+        {label:"Professionnels",options:["Bureaux","Commerce","Copropriété","Fin de chantier","Autre"]}]},
+      {id:"n_freq",label:"Fréquence",type:"select",options:["Tous les jours","Plusieurs fois par semaine","Une fois par semaine","Tous les mois","Tous les 2 mois","Tous les 3 mois","Ponctuel"]},
+      {id:"n_surface",label:"Surface ou nombre de niveaux (facultatif)",type:"text",optional:true},
+      {id:"n_entreprise",label:"Nom de votre entreprise (si pro)",type:"text",optional:true}]},
     pro:{title:"Votre activité",fields:[
       {id:"p_metier",label:"Votre métier",type:"select",options:["Artisan RGE (solaire, PAC, clim, isolation, borne)","Couvreur / façadier","Menuisier (fenêtres, volets, portes)","Salle de bain / plomberie","Électricien","Cuisiniste","Entreprise générale / rénovation complète","Entreprise de nettoyage","Marchand de biens","Autre"]},
       {id:"p_formule",label:"Formule qui vous intéresse",type:"select",options:["Projets qualifiés transmis","RDV posés dans mon agenda","Les deux, à discuter"]},
       {id:"p_entreprise",label:"Nom de l'entreprise",type:"text"},
       {id:"p_zone",label:"Zone d'intervention",type:"text"}]}
   };
-  var labels = {renovation:"Travaux de la maison",vente:"Vendre un bien",nettoyage:"Nettoyage professionnel",pro:"Devenir partenaire"};
+  var labels = {renovation:"Travaux de la maison",vente:"Vendre un bien",nettoyage:"Nettoyage",pro:"Devenir partenaire"};
   var stepNames=['Votre projet','Votre besoin','Vos coordonnées'];
   function show(i){ var sl=document.getElementById('steplabel'); if(sl){ sl.hidden=(i>2); if(i<=2) sl.textContent='Étape '+(i+1)+' sur 3 · '+stepNames[i]; } steps.forEach(function(s,k){ s.hidden=(k!==i); }); bars.forEach(function(b,k){ b.classList.toggle('on', k<=Math.min(i,2)); }); }
   function buildStep2(u){
@@ -908,9 +950,11 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
     });
   });
   /* Ouverture du formulaire depuis la maison 3D, avec le type de travaux déjà choisi */
-  window.ppPick = function(type){
-    data.univers='renovation'; data.r_type=type; buildStep2('renovation'); show(1);
-    document.querySelectorAll('.choice').forEach(function(x){ x.classList.toggle('sel', x.dataset.u==='renovation'); });
+  window.ppPick = function(type, u){
+    u = u || 'renovation'; data.univers=u;
+    if(u==='nettoyage') data.n_type=type; else data.r_type=type;
+    buildStep2(u); show(1);
+    document.querySelectorAll('.choice').forEach(function(x){ x.classList.toggle('sel', x.dataset.u===u); });
     var f=document.getElementById('projet'); if(f) f.scrollIntoView({behavior:'smooth',block:'start'});
   };
   document.getElementById('next2').addEventListener('click', function(){
@@ -947,8 +991,8 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
 </script>
 <script>
 (function(){
-  var SPOTS = {"sdb": [25.34, 32.42], "clim": [45.68, 46.87], "fenetres": [56.73, 47.21], "combles": [33.35, 28.39], "borne": [72.04, 67.11], "pac": [59.29, 64.91], "toit": [54.96, 24.78]};
-  var ORDER = ['toit','combles','fenetres','clim','sdb','pac','borne'];
+  var SPOTS = {"sdb": [25.34, 32.42], "clim": [45.68, 46.87], "fenetres": [56.73, 47.21], "combles": [33.35, 28.39], "borne": [72.04, 67.11], "pac": [59.29, 64.91], "toit": [54.96, 24.78], "vitres": [28.2, 48.6]};
+  var ORDER = ['toit','combles','fenetres','clim','sdb','pac','borne','vitres'];
   var Z = {
     toit:{short:"Toit solaire",where:"Toiture",title:"Panneaux solaires",
       works:["Panneaux solaires en autoconsommation","Batterie physique ou virtuelle","Réfection de toiture"],
@@ -984,7 +1028,14 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
       works:["Borne murale 7 kW","Prise renforcée","Mise aux normes électriques"],
       aids:[["TVA réduite","Logement de plus de 2 ans, installateur qualifié IRVE."],["Prime Advenir","En copropriété uniquement."]],
       note:"Le crédit d'impôt de 500 € a pris fin le 31 décembre 2025.",warn:false,
-      more:"#energie",form:"Borne de recharge"}
+      more:"#energie",form:"Borne de recharge"},
+    vitres:{short:"Lavage de vitres",where:"Vitres · Particuliers",title:"Nettoyage de vitres",
+      worksTitle:"Ce qu'on propose",
+      works:["Toutes les vitres de votre maison ou appartement","Tous les mois, tous les 2 mois ou tous les 3 mois","Sur devis : grandes baies vitrées, plusieurs étages"],
+      aidsTitle:"L'offre",
+      aids:[["89 € TTC le passage","Prix fixe pour un logement standard, quel que soit le nombre de fenêtres."],["Sans engagement","Vous arrêtez quand vous voulez."],["Avec Zerotrace","Notre partenaire pour l'entretien des vitres chez les particuliers."]],
+      note:"",warn:false,stamp:"Offre réservée aux particuliers, à Lyon et autour.",
+      more:"/nettoyage-vitres-lyon/",form:"Vitres de mon logement (forfait 89 € TTC)",u:"nettoyage"}
   };
 
   var house = document.getElementById('house'), svg = house.querySelector('svg');
@@ -1024,15 +1075,15 @@ footer{border-top:1px solid var(--line);padding-block:52px 110px;color:var(--mut
     var h = '<button type="button" class="back" id="back">← Toute la maison</button>';
     h += '<p class="where"><span class="num">'+n+'</span><span class="eyebrow">'+esc(z.where)+'</span></p>';
     h += '<h2 id="ptitle" tabindex="-1">'+esc(z.title)+'</h2>';
-    h += '<div class="blk"><h3>Travaux possibles</h3><ul class="works">'+z.works.map(function(w){return '<li>'+esc(w)+'</li>';}).join('')+'</ul></div>';
-    h += '<div class="blk"><h3>Aides disponibles</h3><ul class="aids">'+z.aids.map(function(a){return '<li><b>'+esc(a[0])+'</b>'+(a[1]?'<span>'+esc(a[1])+'</span>':'<span>Sous conditions.</span>')+'</li>';}).join('')+'</ul></div>';
+    h += '<div class="blk"><h3>'+esc(z.worksTitle||'Travaux possibles')+'</h3><ul class="works">'+z.works.map(function(w){return '<li>'+esc(w)+'</li>';}).join('')+'</ul></div>';
+    h += '<div class="blk"><h3>'+esc(z.aidsTitle||'Aides disponibles')+'</h3><ul class="aids">'+z.aids.map(function(a){return '<li><b>'+esc(a[0])+'</b>'+(a[1]?'<span>'+esc(a[1])+'</span>':'<span>Sous conditions.</span>')+'</li>';}).join('')+'</ul></div>';
     if(z.note) h += '<p class="note'+(z.warn?' warn':'')+'">'+esc(z.note)+'</p>';
     h += '<div class="acts"><a class="btn btn-sun" href="#projet" id="zgo">Faire ma demande : '+esc(z.short.toLowerCase())+' →</a>';
     if(z.more) h += '<a class="more" href="'+z.more+'">En savoir plus</a>';
-    h += '</div><p class="stamp">Aides vérifiées en octobre 2026. Le montant dépend de vos revenus et de votre logement.</p>';
+    h += '</div><p class="stamp">'+esc(z.stamp||"Aides vérifiées en octobre 2026. Le montant dépend de vos revenus et de votre logement.")+'</p>';
     panel.innerHTML = h;
     document.getElementById('back').addEventListener('click', close);
-    document.getElementById('zgo').addEventListener('click', function(e){ if(window.ppPick){ e.preventDefault(); window.ppPick(z.form); } });
+    document.getElementById('zgo').addEventListener('click', function(e){ if(window.ppPick){ e.preventDefault(); window.ppPick(z.form, z.u); } });
   }
 
   function setActive(k){
