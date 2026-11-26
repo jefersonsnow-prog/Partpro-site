@@ -91,6 +91,10 @@
         creneau: val("creneau"), message: val("message"),
         page: location.pathname, consentement: "oui"
       };
+      /* Champs propres à une page (ex. fréquence pour les vitres) : attribut data-extra */
+      $all("[data-extra]", form).forEach(function (el) {
+        if (el.name && !(el.name in data)) data[el.name] = val(el.name);
+      });
       var fd = new FormData();
       Object.keys(data).forEach(function (k) { fd.append(k, data[k]); });
       fd.append("_subject", "Nouveau lead PartPro : " + data.projet + " (" + data.code_postal + ") " + data.prenom);

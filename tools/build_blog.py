@@ -57,7 +57,11 @@ STATIC_PAGES = [
     ("/panneaux-solaires-saint-etienne/", "0.8"),
     ("/pompe-a-chaleur-grenoble/", "0.8"),
     ("/panneaux-solaires-grenoble/", "0.8"),
+    ("/nettoyage-vitres-lyon/", "0.8"),
 ]
+
+# Date de mise en ligne des pages ajoutées après le 08/10/2026
+PAGE_LASTMOD = {"/nettoyage-vitres-lyon/": "2026-11-26"}
 
 MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
           "août", "septembre", "octobre", "novembre", "décembre"]
@@ -422,7 +426,7 @@ def render_sitemap(posts):
     last_post = posts[0]["updated_obj"].isoformat() if posts else today
     rows = []
     for path, prio in STATIC_PAGES:
-        lastmod = last_post if path in ("/", "/blog/") else "2026-10-08"
+        lastmod = last_post if path in ("/", "/blog/") else PAGE_LASTMOD.get(path, "2026-10-08")
         rows.append(f"  <url><loc>{SITE}{path}</loc><lastmod>{lastmod}</lastmod><priority>{prio}</priority></url>")
     for p in posts:
         rows.append(f"  <url><loc>{SITE}/blog/{p['slug']}/</loc><lastmod>{p['updated_obj'].isoformat()}</lastmod><priority>0.6</priority></url>")
