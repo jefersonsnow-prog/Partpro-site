@@ -29,7 +29,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Éviter les tics d'IA : pas de « sans mauvaise surprise » à répétition, pas de « en toute sérénité », pas de mots en trop en fin de phrase.
 - Ne pas cannibaliser : vérifier dans le Journal qu'aucun article publié ne cible déjà le même mot-clé. Si c'est le cas, mettre à jour l'article existant (champ `updated`) plutôt que d'en créer un nouveau.
 
-## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026 et le 28/11/2026 — revérifier avant usage)
+## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026 et le 30/11/2026 — revérifier avant usage)
 
 - Prime à l'autoconsommation : **supprimée** (arrêté du 1er juin 2026) pour les demandes de raccordement déposées depuis le 5 juin 2026.
 - Rachat du surplus solaire (nouvelles demandes) : 1,1 c€ HT/kWh, indexé 2 %/an, contrat 20 ans. ≤ 9 kWc : vente totale impossible.
@@ -46,6 +46,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Urbanisme solaire (vérifié 27/11/2026, service-public F36798, DRAC ARA) : panneaux en toiture = déclaration préalable (cerfa 16702), réponse sous 1 mois si dossier complet, délai allongé notifié dans le 1er mois en SPR / abords MH (accord ABF requis), accord tacite sauf exceptions ; affichage ≥ 2 mois, recours des tiers 2 mois ; DAACT en fin de travaux. Lyon : UNESCO depuis 1998, 2 SPR (Vieux-Lyon PSMV, pentes de la Croix-Rousse).
 - Raccordement PV (energie-info, 26/11/2026) : proposition Enedis sous 6 semaines max sans extension (3 mois avec), Consuel obligatoire avant mise en service ; demande de raccordement = demande de contrat EDF OA.
 - Climat Loire (Météo-France, Saint-Étienne-Bouthéon 395 m, normales 1991-2020) : ≈ 60 j/an Tn ≤ 0 °C, 12 j ≤ -5 °C, 1 j ≤ -10 °C, Tn moyenne janvier 0,3 °C. Conseil France Rénov' Loire = Rénov'actions42.
+- Ensoleillement (Météo-France, fiches climatologiques, insolation 1991-2020, vérifié 30/11/2026) : Lyon-Bron 2 050 h/an (déc. 59 h, juil. 288 h), rayonnement global ≈ 1 300 kWh/m² ; Clermont-Ferrand 1 958 h, ≈ 1 270 kWh/m² ; Grenoble-St-Geoirs 2 108 h, ≈ 1 340 kWh/m² ; Montélimar 2 441 h, ≈ 1 450 kWh/m². Production estimée PartPro (toit sud 30°) : Clermont 1 000-1 150, Lyon 1 050-1 200, Isère 1 100-1 250, sud Drôme 1 150-1 350 kWh/kWc/an. Dégradation : garantie ≥ 80 % à 25 ans, médiane terrain ≈ 0,5 %/an (photovoltaique.info).
 - MaPrimeAdapt' : 70 ans et +, ou 60-69 ans GIR 1 à 6, ou handicap (≥ 50 % ou PCH) ; revenus modestes/très modestes ; 50 % / 70 % des travaux HT, plafond 22 000 € HT ; AMO obligatoire ; dossier avant travaux.
 
 ## Planning des sujets (ordre de priorité)
@@ -62,7 +63,7 @@ Priorité aux requêtes avec intention de projet (prix, aides, comparatifs, « q
 - [x] Remplacer une chaudière gaz par une pompe à chaleur : étapes, coût, aides
 - [x] Prime CEE / Coup de pouce Chauffage 2026 : montants et conditions
 - [x] Panneaux solaires à Lyon : ensoleillement, production, démarches en mairie
-- [ ] Combien produit un panneau solaire en Auvergne-Rhône-Alpes ?
+- [x] Combien produit un panneau solaire en Auvergne-Rhône-Alpes ?
 - [x] Pompe à chaleur à Saint-Étienne et dans la Loire : climat, choix, aides
 - [ ] Pompe à chaleur en montagne / Isère : quelle PAC pour un hiver froid ?
 - [ ] Éco-PTZ 2026 : montant, travaux éligibles, démarches
@@ -108,3 +109,4 @@ Ces sujets peuvent être réécrits proprement (meilleure qualité, chiffres à 
 | 2026-11-25 | prime-cee-coup-de-pouce-chauffage-2026 | prime CEE coup de pouce chauffage | Aides et financement |
 | 2026-11-27 | panneaux-solaires-lyon-demarches-mairie | panneaux solaires Lyon démarches | Solaire |
 | 2026-11-28 | pompe-a-chaleur-saint-etienne-loire | pompe à chaleur Saint-Étienne | Pompe à chaleur |
+| 2026-11-30 | production-panneau-solaire-auvergne-rhone-alpes | production panneau solaire Auvergne-Rhône-Alpes | Solaire |
