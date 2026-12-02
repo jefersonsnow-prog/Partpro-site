@@ -29,7 +29,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Éviter les tics d'IA : pas de « sans mauvaise surprise » à répétition, pas de « en toute sérénité », pas de mots en trop en fin de phrase.
 - Ne pas cannibaliser : vérifier dans le Journal qu'aucun article publié ne cible déjà le même mot-clé. Si c'est le cas, mettre à jour l'article existant (champ `updated`) plutôt que d'en créer un nouveau.
 
-## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026 et le 30/11/2026 — revérifier avant usage)
+## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026 et le 02/12/2026 — revérifier avant usage)
 
 - Prime à l'autoconsommation : **supprimée** (arrêté du 1er juin 2026) pour les demandes de raccordement déposées depuis le 5 juin 2026.
 - Rachat du surplus solaire (nouvelles demandes) : 1,1 c€ HT/kWh, indexé 2 %/an, contrat 20 ans. ≤ 9 kWc : vente totale impossible.
@@ -42,11 +42,12 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Offre intégrée PAC (arrêté du 6/11/2026, JO du 10/11) : depuis le 17/11/2026, bonification CEE 760 000 / 875 000 kWh cumac (chauffage seul / + ECS) pour PAC air-eau agréée remplaçant une chaudière gaz/fioul/charbon, ménages en précarité énergétique, résidence principale. Exclue si aide Anah demandée (sauf refus) ; pas de cumul Coup de pouce Chauffage. « Aide moyenne 9 800 € » = annonce gouvernement, aucun montant en € dans le texte.
 - CEE : depuis le 16/11/2026 (arrêté du 5/11), « modestes » renommés « précarité énergétique » (plafonds hors IDF : 22 259 € pour 1 pers., 32 553 € pour 2, 45 735 € pour 4) ; anciens « précaires » deviennent « très modestes ».
 - Coup de pouce Chauffage : bonification réservée aux PAC agréées (décret 2026-413) pour les devis signés depuis le 1er/09/2026 (n° d'agrément sur devis et facture). Montant fixé par chaque signataire (plus de montant fixe depuis le 1/10/2025). Équipements : PAC air-eau, PAC eau-eau, chaudière biomasse, SSC, raccordement réseau de chaleur, en remplacement charbon/fioul/gaz ; prévu jusqu'au 31/12/2030 (service-public F34421, vérifié 25/11/2026). Cumulable MaPrimeRénov' par geste et éco-PTZ.
-- MaPrimeRénov' PAC en 2027 : suppression annoncée (15/10/2026) au 1er/01/2027 via le budget 2027. Au 23/11/2026 : 1re partie du PLF rejetée par l'Assemblée le 4/11 (mission Cohésion des territoires non débattue), texte au Sénat (mission Cohésion le 1er/12, vote global le 9/12), aucun décret publié (toujours vrai au 28/11/2026, Sénat : 1re partie votée vers le 28-29/11) → forfait 2026 toujours applicable ; aucune règle de transition connue → conseiller de déposer en décembre 2026. Revérifier à chaque article PAC.
+- MaPrimeRénov' PAC en 2027 : suppression annoncée (15/10/2026) au 1er/01/2027 via le budget 2027. Au 23/11/2026 : 1re partie du PLF rejetée par l'Assemblée le 4/11 (mission Cohésion des territoires non débattue), texte au Sénat (mission Cohésion le 1er/12, vote global le 9/12), aucun décret publié (toujours vrai au 28/11/2026, Sénat : 1re partie votée vers le 28-29/11) ; au 02/12/2026 : mission Cohésion examinée au Sénat le 1er/12 (issue non encore relayée), vote d'ensemble prévu le 9/12, toujours aucun texte publié → forfait 2026 toujours applicable ; aucune règle de transition connue → conseiller de déposer en décembre 2026. Revérifier à chaque article PAC.
 - Urbanisme solaire (vérifié 27/11/2026, service-public F36798, DRAC ARA) : panneaux en toiture = déclaration préalable (cerfa 16702), réponse sous 1 mois si dossier complet, délai allongé notifié dans le 1er mois en SPR / abords MH (accord ABF requis), accord tacite sauf exceptions ; affichage ≥ 2 mois, recours des tiers 2 mois ; DAACT en fin de travaux. Lyon : UNESCO depuis 1998, 2 SPR (Vieux-Lyon PSMV, pentes de la Croix-Rousse).
 - Raccordement PV (energie-info, 26/11/2026) : proposition Enedis sous 6 semaines max sans extension (3 mois avec), Consuel obligatoire avant mise en service ; demande de raccordement = demande de contrat EDF OA.
 - Climat Loire (Météo-France, Saint-Étienne-Bouthéon 395 m, normales 1991-2020) : ≈ 60 j/an Tn ≤ 0 °C, 12 j ≤ -5 °C, 1 j ≤ -10 °C, Tn moyenne janvier 0,3 °C. Conseil France Rénov' Loire = Rénov'actions42.
 - Ensoleillement (Météo-France, fiches climatologiques, insolation 1991-2020, vérifié 30/11/2026) : Lyon-Bron 2 050 h/an (déc. 59 h, juil. 288 h), rayonnement global ≈ 1 300 kWh/m² ; Clermont-Ferrand 1 958 h, ≈ 1 270 kWh/m² ; Grenoble-St-Geoirs 2 108 h, ≈ 1 340 kWh/m² ; Montélimar 2 441 h, ≈ 1 450 kWh/m². Production estimée PartPro (toit sud 30°) : Clermont 1 000-1 150, Lyon 1 050-1 200, Isère 1 100-1 250, sud Drôme 1 150-1 350 kWh/kWc/an. Dégradation : garantie ≥ 80 % à 25 ans, médiane terrain ≈ 0,5 %/an (photovoltaique.info).
+- Climat Isère (Météo-France, normales, vérifié 02/12/2026) : Grenoble-Le Versoud 220 m ≈ 67 j Tn ≤ 0, 12 j ≤ -5, 1 j ≤ -10, Tn janv. -1,3 °C (1999-2020) ; Grenoble-St-Geoirs 384 m 66/13/2, -0,7 °C ; Monestier (Trièves) 806 m 92/22/3, -2,1 °C ; Lavaldens 1 070 m 140/52/14, -4,5 °C (2004-2020). Température de base Isère ≈ -10 °C en plaine, ≈ -1 °C par 100 m au-delà de 400 m (≈ -15 °C à 800 m, -17 °C à 1 000 m ; valeurs variables selon la norme). Géothermie « minime importance » ≤ 200 m : déclaration (ADEME).
 - MaPrimeAdapt' : 70 ans et +, ou 60-69 ans GIR 1 à 6, ou handicap (≥ 50 % ou PCH) ; revenus modestes/très modestes ; 50 % / 70 % des travaux HT, plafond 22 000 € HT ; AMO obligatoire ; dossier avant travaux.
 
 ## Planning des sujets (ordre de priorité)
@@ -65,7 +66,7 @@ Priorité aux requêtes avec intention de projet (prix, aides, comparatifs, « q
 - [x] Panneaux solaires à Lyon : ensoleillement, production, démarches en mairie
 - [x] Combien produit un panneau solaire en Auvergne-Rhône-Alpes ?
 - [x] Pompe à chaleur à Saint-Étienne et dans la Loire : climat, choix, aides
-- [ ] Pompe à chaleur en montagne / Isère : quelle PAC pour un hiver froid ?
+- [x] Pompe à chaleur en montagne / Isère : quelle PAC pour un hiver froid ?
 - [ ] Éco-PTZ 2026 : montant, travaux éligibles, démarches
 - [ ] Batterie solaire en 2026 : rentable maintenant que le surplus ne rapporte plus ?
 - [ ] Autoconsommation : comment consommer sa production (chauffe-eau, routeur, programmation)
@@ -110,3 +111,4 @@ Ces sujets peuvent être réécrits proprement (meilleure qualité, chiffres à 
 | 2026-11-27 | panneaux-solaires-lyon-demarches-mairie | panneaux solaires Lyon démarches | Solaire |
 | 2026-11-28 | pompe-a-chaleur-saint-etienne-loire | pompe à chaleur Saint-Étienne | Pompe à chaleur |
 | 2026-11-30 | production-panneau-solaire-auvergne-rhone-alpes | production panneau solaire Auvergne-Rhône-Alpes | Solaire |
+| 2026-12-02 | pompe-a-chaleur-montagne-isere | pompe à chaleur montagne Isère | Pompe à chaleur |
