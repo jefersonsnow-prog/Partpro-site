@@ -362,6 +362,7 @@ def render_post(p, posts):
 {footer}
 {mobilebar}
 <script src="/assets/form.js" defer></script>
+<script src="/assets/fetes.js" defer></script>
 </body>
 </html>
 """)
@@ -403,6 +404,7 @@ def render_index(posts):
 {footer}
 {mobilebar}
 <script src="/assets/form.js" defer></script>
+<script src="/assets/fetes.js" defer></script>
 </body>
 </html>
 """)
