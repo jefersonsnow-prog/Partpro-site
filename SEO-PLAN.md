@@ -29,7 +29,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Éviter les tics d'IA : pas de « sans mauvaise surprise » à répétition, pas de « en toute sérénité », pas de mots en trop en fin de phrase.
 - Ne pas cannibaliser : vérifier dans le Journal qu'aucun article publié ne cible déjà le même mot-clé. Si c'est le cas, mettre à jour l'article existant (champ `updated`) plutôt que d'en créer un nouveau.
 
-## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026 et le 04/12/2026 — revérifier avant usage)
+## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026, le 04/12/2026 et le 05/12/2026 — revérifier avant usage)
 
 - Prime à l'autoconsommation : **supprimée** (arrêté du 1er juin 2026) pour les demandes de raccordement déposées depuis le 5 juin 2026.
 - Rachat du surplus solaire (nouvelles demandes) : 1,1 c€ HT/kWh, indexé 2 %/an, contrat 20 ans. ≤ 9 kWc : vente totale impossible.
@@ -49,6 +49,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Ensoleillement (Météo-France, fiches climatologiques, insolation 1991-2020, vérifié 30/11/2026) : Lyon-Bron 2 050 h/an (déc. 59 h, juil. 288 h), rayonnement global ≈ 1 300 kWh/m² ; Clermont-Ferrand 1 958 h, ≈ 1 270 kWh/m² ; Grenoble-St-Geoirs 2 108 h, ≈ 1 340 kWh/m² ; Montélimar 2 441 h, ≈ 1 450 kWh/m². Production estimée PartPro (toit sud 30°) : Clermont 1 000-1 150, Lyon 1 050-1 200, Isère 1 100-1 250, sud Drôme 1 150-1 350 kWh/kWc/an. Dégradation : garantie ≥ 80 % à 25 ans, médiane terrain ≈ 0,5 %/an (photovoltaique.info).
 - Climat Isère (Météo-France, normales, vérifié 02/12/2026) : Grenoble-Le Versoud 220 m ≈ 67 j Tn ≤ 0, 12 j ≤ -5, 1 j ≤ -10, Tn janv. -1,3 °C (1999-2020) ; Grenoble-St-Geoirs 384 m 66/13/2, -0,7 °C ; Monestier (Trièves) 806 m 92/22/3, -2,1 °C ; Lavaldens 1 070 m 140/52/14, -4,5 °C (2004-2020). Température de base Isère ≈ -10 °C en plaine, ≈ -1 °C par 100 m au-delà de 400 m (≈ -15 °C à 800 m, -17 °C à 1 000 m ; valeurs variables selon la norme). Géothermie « minime importance » ≤ 200 m : déclaration (ADEME).
 - Éco-PTZ (service-public F19905 vérifié 01/09/2026, ANIL à jour 02/09/2026, vérifié 04/12/2026) : sans condition de ressources ; propriétaire occupant ou bailleur (résidence principale), copropriétaire pour sa quote-part ; logement achevé > 2 ans (sauf éco-PTZ MaPrimeRénov'). Plafonds : parois vitrées seules 7 000 €, 1 action 15 000 €, 2 actions 25 000 €, 3+ 30 000 € (15 ans) ; performance globale 50 000 € (20 ans, audit + gain ≥ 2 classes DPE) ; couplé MaPrimeRénov' 50 000 € dans la limite du reste à payer (20 ans, notification Anah < 6 mois) ; assainissement non collectif 10 000 €. Complémentaire dans les 5 ans. Entreprise RGE (sauf assainissement sans énergie). Travaux justifiés sous 3 ans. Dispositif jusqu'au 31/12/2027. Critères techniques réécrits par arrêté du 25/08/2026 (offres depuis le 1er/09/2026), catégories inchangées. PLF 2027 : amendement Sénat (24/11/2026) ouvrant l'éco-PTZ au confort d'été, non définitif.
+- Batterie solaire (vérifié 05/12/2026) : BOFiP BOI-TVA-LIQ-30-20-97 version du 10/06/2026 : batterie = aucun taux réduit ; panneaux + batterie en prestation unique = tout à 20 % ; éléments réellement vendus séparément = chacun son taux. Aucune aide nationale au stockage. Prix posés (comparateurs 2026) : ≈ 5 kWh 3 500-6 000 €, ≈ 10 kWh 6 000-10 000 €. Tarif Bleu Base 6 kVA depuis le 1/08/2026 ≈ 0,2001 €/kWh TTC (HP 0,2142 / HC 0,1589), abonnement 190,35 €/an ; prochaine évolution TRVE possible au 1/02/2027.
 - MaPrimeAdapt' : 70 ans et +, ou 60-69 ans GIR 1 à 6, ou handicap (≥ 50 % ou PCH) ; revenus modestes/très modestes ; 50 % / 70 % des travaux HT, plafond 22 000 € HT ; AMO obligatoire ; dossier avant travaux.
 
 ## Planning des sujets (ordre de priorité)
@@ -69,7 +70,7 @@ Priorité aux requêtes avec intention de projet (prix, aides, comparatifs, « q
 - [x] Pompe à chaleur à Saint-Étienne et dans la Loire : climat, choix, aides
 - [x] Pompe à chaleur en montagne / Isère : quelle PAC pour un hiver froid ?
 - [x] Éco-PTZ 2026 : montant, travaux éligibles, démarches
-- [ ] Batterie solaire en 2026 : rentable maintenant que le surplus ne rapporte plus ?
+- [x] Batterie solaire en 2026 : rentable maintenant que le surplus ne rapporte plus ?
 - [ ] Autoconsommation : comment consommer sa production (chauffe-eau, routeur, programmation)
 - [ ] Climatisation réversible et TVA 5,5 % : quelles conditions ?
 - [ ] Démarchage abusif rénovation énergétique : vos droits (rétractation, Bloctel, signalement)
@@ -114,3 +115,4 @@ Ces sujets peuvent être réécrits proprement (meilleure qualité, chiffres à 
 | 2026-11-30 | production-panneau-solaire-auvergne-rhone-alpes | production panneau solaire Auvergne-Rhône-Alpes | Solaire |
 | 2026-12-02 | pompe-a-chaleur-montagne-isere | pompe à chaleur montagne Isère | Pompe à chaleur |
 | 2026-12-04 | eco-ptz-2026 | éco-PTZ 2026 | Aides et financement |
+| 2026-12-05 | batterie-solaire-rentable-2026 | batterie solaire rentable 2026 | Solaire |
