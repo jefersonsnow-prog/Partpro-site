@@ -29,7 +29,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Éviter les tics d'IA : pas de « sans mauvaise surprise » à répétition, pas de « en toute sérénité », pas de mots en trop en fin de phrase.
 - Ne pas cannibaliser : vérifier dans le Journal qu'aucun article publié ne cible déjà le même mot-clé. Si c'est le cas, mettre à jour l'article existant (champ `updated`) plutôt que d'en créer un nouveau.
 
-## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026, le 04/12/2026 et le 05/12/2026 — revérifier avant usage)
+## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026, le 04/12/2026, le 05/12/2026 et le 07/12/2026 — revérifier avant usage)
 
 - Prime à l'autoconsommation : **supprimée** (arrêté du 1er juin 2026) pour les demandes de raccordement déposées depuis le 5 juin 2026.
 - Rachat du surplus solaire (nouvelles demandes) : 1,1 c€ HT/kWh, indexé 2 %/an, contrat 20 ans. ≤ 9 kWc : vente totale impossible.
@@ -38,7 +38,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - MaPrimeRénov' par geste depuis le 1er/09/2026 (décret 2026-822) : restent PAC air-eau, PAC géothermique/solarothermique, réseau de chaleur, audit, dépose cuve fioul. Isolation, ventilation, bois, chauffe-eau thermo et solaire sortis du geste.
 - Forfaits PAC air-eau : 5 000 / 4 000 / 3 000 € (très modestes / modestes / intermédiaires), plafond 12 000 €. Géothermie : 11 000 / 9 000 / 6 000 €, plafond 18 000 €. Rien pour les revenus supérieurs.
 - Rénovation d'ampleur : garder ou remettre une chaudière gaz/fioul rend le projet inéligible (depuis le 1er/09/2026).
-- PAC air-air : pas de MaPrimeRénov' par geste ; TVA 5,5 % depuis le 18/07/2026 (arrêté du 13/07/2026, JO 17/07) : appareil fixe posé par un pro, logement > 2 ans, ≤ 12 kW classe ≥ A++ (mono-split) / ≥ A+ (multi-split) ; sinon pose 10 %, matériel seul 20 % (précisé le 21/11/2026). Prime CEE possible (fiche BAR-TH-129, pro RGE), montant libre.
+- PAC air-air : pas de MaPrimeRénov' par geste ; TVA 5,5 % depuis le 18/07/2026 (arrêté du 13/07/2026, JO 17/07) : appareil fixe posé par un pro, logement > 2 ans, ≤ 12 kW classe ≥ A++ (mono-split) / ≥ A+ (multi-split) ; sinon pose 10 %, matériel seul 20 % (précisé le 21/11/2026). Prime CEE possible (fiche BAR-TH-129, pro RGE), montant libre. Précisions (service-public A19002, CAPEB 24/07/2026, vérifié 07/12/2026) : > 12 kW = seuils d'efficacité saisonnière (PAC en toiture) ; fluide conforme F-Gas à la date du devis ; climatiseurs mobiles exclus ; 5,5 % sur fourniture + pose ; fait générateur = travaux/encaissement (pas date du devis) ; seuil 12 kW en multi-split : puissance totale probable, non confirmé. Attestation Cerfa 1301-SD remplacée par une mention sur devis/facture (loi 2025-127, art. 41), facture à garder jusqu'au 31/12 de la 5e année.
 - Offre intégrée PAC (arrêté du 6/11/2026, JO du 10/11) : depuis le 17/11/2026, bonification CEE 760 000 / 875 000 kWh cumac (chauffage seul / + ECS) pour PAC air-eau agréée remplaçant une chaudière gaz/fioul/charbon, ménages en précarité énergétique, résidence principale. Exclue si aide Anah demandée (sauf refus) ; pas de cumul Coup de pouce Chauffage. « Aide moyenne 9 800 € » = annonce gouvernement, aucun montant en € dans le texte.
 - CEE : depuis le 16/11/2026 (arrêté du 5/11), « modestes » renommés « précarité énergétique » (plafonds hors IDF : 22 259 € pour 1 pers., 32 553 € pour 2, 45 735 € pour 4) ; anciens « précaires » deviennent « très modestes ».
 - Coup de pouce Chauffage : bonification réservée aux PAC agréées (décret 2026-413) pour les devis signés depuis le 1er/09/2026 (n° d'agrément sur devis et facture). Montant fixé par chaque signataire (plus de montant fixe depuis le 1/10/2025). Équipements : PAC air-eau, PAC eau-eau, chaudière biomasse, SSC, raccordement réseau de chaleur, en remplacement charbon/fioul/gaz ; prévu jusqu'au 31/12/2030 (service-public F34421, vérifié 25/11/2026). Cumulable MaPrimeRénov' par geste et éco-PTZ.
@@ -72,7 +72,7 @@ Priorité aux requêtes avec intention de projet (prix, aides, comparatifs, « q
 - [x] Éco-PTZ 2026 : montant, travaux éligibles, démarches
 - [x] Batterie solaire en 2026 : rentable maintenant que le surplus ne rapporte plus ?
 - [ ] Autoconsommation : comment consommer sa production (chauffe-eau, routeur, programmation)
-- [ ] Climatisation réversible et TVA 5,5 % : quelles conditions ?
+- [x] Climatisation réversible et TVA 5,5 % : quelles conditions ?
 - [ ] Démarchage abusif rénovation énergétique : vos droits (rétractation, Bloctel, signalement)
 - [ ] Vérifier qu'un artisan est RGE : la méthode pas à pas
 - [ ] Rénovation d'ampleur MaPrimeRénov' 2026 : conditions et Mon Accompagnateur Rénov'
@@ -116,3 +116,4 @@ Ces sujets peuvent être réécrits proprement (meilleure qualité, chiffres à 
 | 2026-12-02 | pompe-a-chaleur-montagne-isere | pompe à chaleur montagne Isère | Pompe à chaleur |
 | 2026-12-04 | eco-ptz-2026 | éco-PTZ 2026 | Aides et financement |
 | 2026-12-05 | batterie-solaire-rentable-2026 | batterie solaire rentable 2026 | Solaire |
+| 2026-12-07 | climatisation-reversible-tva-5-5 | climatisation réversible TVA 5,5 % | Climatisation |
