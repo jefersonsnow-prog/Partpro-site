@@ -29,7 +29,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Éviter les tics d'IA : pas de « sans mauvaise surprise » à répétition, pas de « en toute sérénité », pas de mots en trop en fin de phrase.
 - Ne pas cannibaliser : vérifier dans le Journal qu'aucun article publié ne cible déjà le même mot-clé. Si c'est le cas, mettre à jour l'article existant (champ `updated`) plutôt que d'en créer un nouveau.
 
-## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026, le 04/12/2026, le 05/12/2026, le 07/12/2026 et le 09/12/2026 — revérifier avant usage)
+## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026, le 04/12/2026, le 05/12/2026, le 07/12/2026, le 09/12/2026 et le 11/12/2026 — revérifier avant usage)
 
 - Prime à l'autoconsommation : **supprimée** (arrêté du 1er juin 2026) pour les demandes de raccordement déposées depuis le 5 juin 2026.
 - Rachat du surplus solaire (nouvelles demandes) : 1,1 c€ HT/kWh, indexé 2 %/an, contrat 20 ans. ≤ 9 kWc : vente totale impossible.
@@ -52,6 +52,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Batterie solaire (vérifié 05/12/2026) : BOFiP BOI-TVA-LIQ-30-20-97 version du 10/06/2026 : batterie = aucun taux réduit ; panneaux + batterie en prestation unique = tout à 20 % ; éléments réellement vendus séparément = chacun son taux. Aucune aide nationale au stockage. Prix posés (comparateurs 2026) : ≈ 5 kWh 3 500-6 000 €, ≈ 10 kWh 6 000-10 000 €. Tarif Bleu Base 6 kVA depuis le 1/08/2026 ≈ 0,2001 €/kWh TTC (HP 0,2142 / HC 0,1589), abonnement 190,35 €/an ; prochaine évolution TRVE possible au 1/02/2027.
 - Heures creuses (Enedis, magazine 9/11/2026 et CP 10/11/2026, vérifié 09/12/2026) : phase 1 ≈ 1,7 M clients nov. 2025-mai 2026 ; phase 2 depuis le 1er/12/2026, 9,3 M clients progressivement jusqu'à fin oct. 2027. 8 h creuses/jour dont ≥ 5 h consécutives la nuit ; hiver (1/11-31/03) fenêtres 11 h-17 h et 21 h-7 h, été (1/04-31/10) 10 h-18 h et 23 h-7 h ; plages fixées par Enedis, non choisies ; fournisseur prévient ≈ 1 mois avant ; contacteur HP/HC du ballon s'adapte normalement seul, appareils à horaire fixe à reprogrammer.
 - Routeur solaire (comparateurs 2026, vérifié 09/12/2026) : boîtier 150-900 €, pose 100-300 €, total ≈ 250-1 100 € ; jamais en gradateur sur ballon thermodynamique ; précautions sur ballons à carte électronique/ACI. Tarif Bleu Base 0,2001 €/kWh toujours en vigueur au 09/12/2026, évolution au 1/02/2027 non décidée.
+- Démarchage (vérifié 11/12/2026, service-public F23224 vérifiée 11/08/2026, ANIL loi 2025-594) : démarchage téléphonique interdit pour économies d'énergie/ENR depuis loi 2020-901, même avec accord, sauf contrat en cours ; loi 2025-594 du 30/06/2025 : étendu SMS/messageries, courriels, réseaux sociaux (dès juillet 2025) et adaptation au vieillissement/handicap (11/08/2026) ; contrat conclu = nul ; amende ≤ 75 000 € / 375 000 €. **Bloctel supprimé le 11/08/2026** → consentement préalable exprès, preuve à la charge du pro. Porte-à-porte autorisé : 14 j de rétractation (prolongé 12 mois si info absente), aucun paiement ni exécution pendant 7 j (contrat non valable sinon, 2 ans / 150 000 €), remboursement sous 14 j ; mention RGE par catégorie + sous-traitants au contrat ; usurpation organisme public 2 ans / 300 000 €. Signalement : SignalConso, 33700, France Rénov' 0 808 800 700. Crédit affecté : réforme entrée en vigueur le 20/11/2026, fiche service-public en cours de mise à jour.
 - MaPrimeAdapt' : 70 ans et +, ou 60-69 ans GIR 1 à 6, ou handicap (≥ 50 % ou PCH) ; revenus modestes/très modestes ; 50 % / 70 % des travaux HT, plafond 22 000 € HT ; AMO obligatoire ; dossier avant travaux.
 
 ## Planning des sujets (ordre de priorité)
@@ -75,7 +76,7 @@ Priorité aux requêtes avec intention de projet (prix, aides, comparatifs, « q
 - [x] Batterie solaire en 2026 : rentable maintenant que le surplus ne rapporte plus ?
 - [x] Autoconsommation : comment consommer sa production (chauffe-eau, routeur, programmation)
 - [x] Climatisation réversible et TVA 5,5 % : quelles conditions ?
-- [ ] Démarchage abusif rénovation énergétique : vos droits (rétractation, Bloctel, signalement)
+- [x] Démarchage abusif rénovation énergétique : vos droits (rétractation, Bloctel, signalement)
 - [ ] Vérifier qu'un artisan est RGE : la méthode pas à pas
 - [ ] Rénovation d'ampleur MaPrimeRénov' 2026 : conditions et Mon Accompagnateur Rénov'
 - [ ] DPE et passoires thermiques : calendrier des interdictions de location
@@ -120,3 +121,4 @@ Ces sujets peuvent être réécrits proprement (meilleure qualité, chiffres à 
 | 2026-12-05 | batterie-solaire-rentable-2026 | batterie solaire rentable 2026 | Solaire |
 | 2026-12-07 | climatisation-reversible-tva-5-5 | climatisation réversible TVA 5,5 % | Climatisation |
 | 2026-12-09 | autoconsommation-solaire-consommer-sa-production | autoconsommation solaire | Solaire |
+| 2026-12-11 | demarchage-abusif-renovation-energetique | démarchage abusif rénovation énergétique | Rénovation |
