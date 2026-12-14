@@ -29,7 +29,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Éviter les tics d'IA : pas de « sans mauvaise surprise » à répétition, pas de « en toute sérénité », pas de mots en trop en fin de phrase.
 - Ne pas cannibaliser : vérifier dans le Journal qu'aucun article publié ne cible déjà le même mot-clé. Si c'est le cas, mettre à jour l'article existant (champ `updated`) plutôt que d'en créer un nouveau.
 
-## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026, le 04/12/2026, le 05/12/2026, le 07/12/2026, le 09/12/2026 et le 11/12/2026 — revérifier avant usage)
+## Faits de référence (vérifiés le 17/11/2026, complétés le 18/11/2026, le 20/11/2026 le 21/11/2026, le 23/11/2026, le 25/11/2026, le 27/11/2026, le 28/11/2026, le 30/11/2026, le 02/12/2026, le 04/12/2026, le 05/12/2026, le 07/12/2026, le 09/12/2026, le 11/12/2026 et le 14/12/2026 — revérifier avant usage)
 
 - Prime à l'autoconsommation : **supprimée** (arrêté du 1er juin 2026) pour les demandes de raccordement déposées depuis le 5 juin 2026.
 - Rachat du surplus solaire (nouvelles demandes) : 1,1 c€ HT/kWh, indexé 2 %/an, contrat 20 ans. ≤ 9 kWc : vente totale impossible.
@@ -53,6 +53,7 @@ Ce fichier guide chaque publication automatique. **À lire en entier avant d'éc
 - Heures creuses (Enedis, magazine 9/11/2026 et CP 10/11/2026, vérifié 09/12/2026) : phase 1 ≈ 1,7 M clients nov. 2025-mai 2026 ; phase 2 depuis le 1er/12/2026, 9,3 M clients progressivement jusqu'à fin oct. 2027. 8 h creuses/jour dont ≥ 5 h consécutives la nuit ; hiver (1/11-31/03) fenêtres 11 h-17 h et 21 h-7 h, été (1/04-31/10) 10 h-18 h et 23 h-7 h ; plages fixées par Enedis, non choisies ; fournisseur prévient ≈ 1 mois avant ; contacteur HP/HC du ballon s'adapte normalement seul, appareils à horaire fixe à reprogrammer.
 - Routeur solaire (comparateurs 2026, vérifié 09/12/2026) : boîtier 150-900 €, pose 100-300 €, total ≈ 250-1 100 € ; jamais en gradateur sur ballon thermodynamique ; précautions sur ballons à carte électronique/ACI. Tarif Bleu Base 0,2001 €/kWh toujours en vigueur au 09/12/2026, évolution au 1/02/2027 non décidée.
 - Démarchage (vérifié 11/12/2026, service-public F23224 vérifiée 11/08/2026, ANIL loi 2025-594) : démarchage téléphonique interdit pour économies d'énergie/ENR depuis loi 2020-901, même avec accord, sauf contrat en cours ; loi 2025-594 du 30/06/2025 : étendu SMS/messageries, courriels, réseaux sociaux (dès juillet 2025) et adaptation au vieillissement/handicap (11/08/2026) ; contrat conclu = nul ; amende ≤ 75 000 € / 375 000 €. **Bloctel supprimé le 11/08/2026** → consentement préalable exprès, preuve à la charge du pro. Porte-à-porte autorisé : 14 j de rétractation (prolongé 12 mois si info absente), aucun paiement ni exécution pendant 7 j (contrat non valable sinon, 2 ans / 150 000 €), remboursement sous 14 j ; mention RGE par catégorie + sous-traitants au contrat ; usurpation organisme public 2 ans / 300 000 €. Signalement : SignalConso, 33700, France Rénov' 0 808 800 700. Crédit affecté : réforme entrée en vigueur le 20/11/2026, fiche service-public en cours de mise à jour.
+- RGE (vérifié 14/12/2026, service-public F32251 vérifiée 09/06/2026, guide Anah sept. 2026, ANIL loi 2025-594 + presse spécialisée) : label 4 ans, suivi annuel, contrôle de chantiers dans les 2 ans suivant attribution/renouvellement (2 à 5 chantiers déclarés par catégorie) ; organismes travaux : Qualibat, Qualit'EnR, Qualifelec, Éco Artisan, Pros de la performance énergétique ; exigé pour MaPrimeRénov', aides Anah, CEE, éco-PTZ. Anah : RGE au dépôt de la demande ET à la réalisation ; CEE : à la date d'engagement (devis). Sous-traitance chantiers aidés limitée à 2 rangs depuis le 1/01/2026 ; à partir du 1/01/2027 l'entreprise principale qui facture des travaux sous-traités doit détenir un signe de qualité (RGE travaux suffit ; sinon certification « vente sous-traitée », arrêté du 30/09/2026 ; décret de déc. 2026 cité par la presse, non vérifié sur Légifrance) ; aucune règle de transition publiée pour devis 2026 facturés en 2027.
 - MaPrimeAdapt' : 70 ans et +, ou 60-69 ans GIR 1 à 6, ou handicap (≥ 50 % ou PCH) ; revenus modestes/très modestes ; 50 % / 70 % des travaux HT, plafond 22 000 € HT ; AMO obligatoire ; dossier avant travaux.
 
 ## Planning des sujets (ordre de priorité)
@@ -77,7 +78,7 @@ Priorité aux requêtes avec intention de projet (prix, aides, comparatifs, « q
 - [x] Autoconsommation : comment consommer sa production (chauffe-eau, routeur, programmation)
 - [x] Climatisation réversible et TVA 5,5 % : quelles conditions ?
 - [x] Démarchage abusif rénovation énergétique : vos droits (rétractation, Bloctel, signalement)
-- [ ] Vérifier qu'un artisan est RGE : la méthode pas à pas
+- [x] Vérifier qu'un artisan est RGE : la méthode pas à pas
 - [ ] Rénovation d'ampleur MaPrimeRénov' 2026 : conditions et Mon Accompagnateur Rénov'
 - [ ] DPE et passoires thermiques : calendrier des interdictions de location
 - [ ] Isolation des combles en 2026 sans MaPrimeRénov' : quelles aides restent ?
@@ -122,3 +123,4 @@ Ces sujets peuvent être réécrits proprement (meilleure qualité, chiffres à 
 | 2026-12-07 | climatisation-reversible-tva-5-5 | climatisation réversible TVA 5,5 % | Climatisation |
 | 2026-12-09 | autoconsommation-solaire-consommer-sa-production | autoconsommation solaire | Solaire |
 | 2026-12-11 | demarchage-abusif-renovation-energetique | démarchage abusif rénovation énergétique | Rénovation |
+| 2026-12-14 | verifier-artisan-rge | vérifier artisan RGE | Aides et financement |
